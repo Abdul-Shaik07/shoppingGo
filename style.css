@@ -1,0 +1,530 @@
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    list-style: none;
+
+}
+
+
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #fff3f3;
+    /* background-color: black; */
+}
+
+.header nav {
+    height: 70px;
+}
+
+nav .login-signup button {
+
+    background-color: #3254a4;
+    outline: none !important;
+    box-shadow: none !important;
+    padding: 5px 20px;
+    color: #fafafa;
+    transition: all ease-in-out 0.3s;
+}
+
+.login-signup button:hover {
+    background-color: darkblue;
+}
+
+header .modal ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.sliders-container .carousel {
+    width: 100%;
+    height: 620px;
+}
+
+
+.carousel .carousel-inner .carousel-item {
+    width: 100%;
+    height: 100%;
+}
+
+
+
+.carousel-item img {
+    height: 620px;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+@media  screen and (max-width: 768px) {
+    .sliders-container .carousel {
+        width: 100%;
+        height: 300px;
+    }
+    .carousel .carousel-inner .carousel-item {
+        width: 100%;
+        height: 100%;
+    }
+    .carousel-item img {
+        width: 100%;
+        height:300px;
+        object-fit: cover;
+    }
+    
+}
+
+
+.main-section {
+    margin-top: 3.4rem;
+}
+
+.categories-section {
+    margin: 1rem;
+}
+
+.categories-section h5 {
+    text-align: center;
+    text-transform: uppercase;
+    margin: 1rem;
+    font-size: large;
+}
+
+.trending-container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    /* padding: 0 15px; */
+}
+
+.trending-container .trending {
+    flex: 0 0 calc(16.66% - 1rem);
+    overflow: hidden;
+    position: relative;
+    /* height: 330px; */
+    /* min-width: 100px */
+}
+
+.trending .text {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fafafa;
+    text-transform: uppercase;
+    /* font-size: medium; */
+    font-weight: bold;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(10px, 2vw, 16px);
+}
+
+
+.trending-container .trending img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    transition: transform ease-in-out 0.3s;
+}
+
+.trending-container .trending:hover img {
+    transform: scale(1.05);
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .trending-container .trending {
+        flex: 0 0 calc(33.33% - 0.5rem);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .trending-container .trending {
+        flex: 0 0 calc(25% - 0.5rem);
+
+    }  
+}
+
+
+.banner-image {
+    width: 100%;
+    margin: 1rem 0;
+}
+
+.banner-image h5 {
+    text-align: center;
+    text-transform: uppercase;
+    margin: 1rem;
+    font-size: large;
+}
+
+.banner-image .banner-container img{
+    width: 100%;
+    object-fit: cover;
+}
+
+
+.best-seller-section {
+    margin: 1rem;
+}
+
+.best-seller-section .best-seller-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    
+    gap: 1.5rem;
+}
+
+.best-seller-section  h5 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: large;
+    margin: 1rem;
+}
+
+.best-seller-section h5 a {
+    text-decoration: none;
+}
+
+.best-seller-section  h5 a:hover {
+    text-decoration: underline;
+}
+
+.best-seller-container .best-seller-card {
+    flex: 1 1 calc(25% - 1.5rem);
+    min-width: 250px;
+    /* height: 250px */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    
+}
+
+.best-seller-card .image-container {
+    position: relative;
+}
+
+.best-seller-card .quick-view-container {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-transform: uppercase;
+    font-size: medium;
+    font-weight: 500;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 10px;
+    background-color: #fafafa;
+    color: #000;
+    opacity: 0;
+    transition: all ease-in-out 0.4s;
+    cursor: pointer;
+}
+
+.best-seller-card:hover .quick-view-container {
+    opacity: 1;
+}
+
+.best-seller-card img {
+    width: 100%;
+    object-fit: cover;
+}
+
+/* .best-seller-card:hover img {
+    transform: scale(1.08);
+} */
+
+.best-seller-card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #fafafa;
+    padding: 15px 10px;
+    gap: 0.35rem;
+}
+
+.card-body .brand-name {
+    text-transform: uppercase;
+    color: rgb(103, 35, 35);
+}
+
+.card-body .rating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.4rem;
+    background-color: rgb(159, 66, 66);
+    padding: 3px 10px;
+    border-radius: 5px;
+    color: #fafafa;
+}
+
+.card-body .brand-name, .card-body .type, .card-body .rating, .card-body .price-section {
+    text-align: center;
+}
+
+.card-body .marked-price {
+    text-decoration: line-through;
+}
+
+/* .card-body .rating {
+    background-color: rgb(159, 66, 66);
+    padding: 3px 10px;
+    border-radius: 5px;
+    color: #fafafa;
+} */
+
+
+@media (min-width: 500px) and (max-width: 768px) {
+
+    .best-seller-container .best-seller-card {
+        flex: 0 0 calc(50% - 1.5rem);
+        min-width: 200px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .best-seller-section .best-seller-container {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+    }
+
+    .best-seller-container::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .best-seller-card {
+        flex: 0 0 90%;
+        min-width: 250px;
+        padding: 5px 0;
+    }
+
+    .best-seller-card .card-body {
+        font-size: small;
+    }
+}
+
+.beauty-products-section, .shoe-section {
+    margin: 1rem;
+}
+
+.beauty-products-section h5, .shoe-section h5{
+
+    text-align: center;
+    text-transform: uppercase;
+    font-size: large;
+    margin: 1rem;
+}
+
+.beauty-products-section .beauty-container, .shoe-section .shoe-container {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.beauty-container .beauty-products-card, .shoe-container .shoe-product-card {
+    flex: 1 1 calc(25% - 1.5rem);
+    display: flex;
+    flex-direction: column;
+    min-width: 250px;
+    cursor: pointer;
+}
+
+.beauty-products-card .image-section, .shoe-product-card .image-container {
+    position: relative;
+}
+
+.beauty-products-card .image-section img, .shoe-product-card .image-container img{
+    width: 100%;
+    object-fit: cover;
+}
+
+.image-section .quick-view-container, .image-container .quick-view-container {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    color: #000;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    padding: 10px 10px;
+    opacity: 0;
+    background-color: #fafafa;
+    text-transform: uppercase;
+    transition: all ease-in-out 0.4s;
+}
+
+.beauty-products-card:hover .quick-view-container, .shoe-product-card:hover .quick-view-container {
+    opacity: 1;
+}
+
+.beauty-products-card .card-body, .shoe-product-card .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #fafafa;
+    padding: 15px 10px;
+    line-height: 1.5;
+}
+
+
+.beauty-products-card .card-body .brand-name, .shoe-product-card .card-body .brand-name {
+    text-transform: uppercase;
+    color: rgb(103, 35, 35);
+}
+
+
+.beauty-products-card .card-body .ratings, .shoe-product-card .card-body .rating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.card-body .brand-name, .card-body .text, .card-body .ratings, .card-body .price-details {
+    text-align: center;
+}
+
+.card-body .marked-price {
+    text-decoration: line-through;
+}
+
+.card-body .ratings {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.4rem;
+    background-color: rgb(159, 66, 66);
+    padding: 3px 10px;
+    border-radius: 5px;
+    color: #fafafa;
+}
+
+
+@media (min-width: 500px) and (max-width: 768px) {
+
+    .beauty-container .beauty-products-card, .shoe-container .shoe-product-card {
+        flex: 0 0 calc(50% - 1.5rem);
+        min-width: 200px;
+    }
+
+    .beauty-products-card .image-section img, .shoe-product-card .image-container img{
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .beauty-products-section .beauty-container, .shoe-section .shoe-container {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+    }
+
+    .beauty-container::-webkit-scrollbar, .shoe-container::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .beauty-products-card, .shoe-product-card {
+        flex: 0 0 90%;
+        min-width: 250px;
+        padding: 5px 0;
+    }
+
+    .beauty-products-card .card-body, .shoe-product-card .card-body {
+        font-size: small;
+    }
+}
+
+.shoe-section {
+    margin-bottom: 1.5rem;
+}
+
+footer {
+    background-color: #fffffff0;
+}
+
+footer .first-footer {
+    display: flex;
+    justify-content: space-around;
+    /* align-items: center; */
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    background-color: #fffffff0;
+}
+
+.first-footer .exchange span img, .handpicked span img, .assurance span img{
+    height: 100px;
+    /* width: 150px; */
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.exchange .handpicked .assurance {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.exchange h6 {
+    text-transform: uppercase;
+    text-align: center;
+}
+
+
+footer .second-footer {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;  
+}
+
+.second-footer ul li a {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.719);
+}
+
+.second-footer h6 {
+    text-align: left;
+    margin-left: 2rem;
+}
+
+.second-footer ul li a:hover {
+    text-decoration: underline;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .first-footer .exchange span img, .handpicked span img, .assurance span img{
+        height: 70px;
+        width: 80px;
+    }
+
+}
