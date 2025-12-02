@@ -34,6 +34,17 @@ nav .login-signup button {
     background-color: darkblue;
 }
 
+header .fade {
+    background-color: #000000db;
+}
+
+header .modal-dialog {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 header .modal ul{
     display: flex;
     flex-wrap: wrap;
@@ -41,9 +52,13 @@ header .modal ul{
     align-items: center;
 }
 
+.button-cart {
+    cursor: pointer;
+}
+
 .sliders-container .carousel {
     width: 100%;
-    height: 620px;
+    height: 650px;
 }
 
 
@@ -51,8 +66,6 @@ header .modal ul{
     width: 100%;
     height: 100%;
 }
-
-
 
 .carousel-item img {
     height: 620px;
@@ -209,6 +222,7 @@ header .modal ul{
     display: flex;
     flex-direction: column;
     cursor: pointer;
+    background-color: #fafafa;
     
 }
 
@@ -254,7 +268,6 @@ header .modal ul{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background-color: #fafafa;
     padding: 15px 10px;
     gap: 0.35rem;
 }
@@ -290,6 +303,26 @@ header .modal ul{
     color: #fafafa;
 } */
 
+.card-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fafafa;
+    border: 0;
+    margin-top: -8px;
+}
+
+.card-footer .btn {
+    
+    background-color: rgb(159, 66, 66);
+    color: #fafafa;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.card-footer .btn:active {
+    background-color: rgb(79, 30, 24);
+}
 
 @media (min-width: 500px) and (max-width: 768px) {
 
@@ -387,6 +420,7 @@ header .modal ul{
     background-color: #fafafa;
     padding: 15px 10px;
     line-height: 1.5;
+    gap: 0.35rem;
 }
 
 
@@ -470,11 +504,21 @@ footer {
 footer .first-footer {
     display: flex;
     justify-content: space-around;
-    /* align-items: center; */
+    align-items: center;
     width: 100%;
     height: 150px;
     padding: 10px;
     background-color: #fffffff0;
+    gap: 1rem;
+}
+
+.first-footer .exchange, .first-footer .handpicked, .first-footer .assurance {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.35rem;
+    flex: 1 1 calc(33.33% - 1rem);
 }
 
 .first-footer .exchange span img, .handpicked span img, .assurance span img{
@@ -499,10 +543,18 @@ footer .first-footer {
 
 
 footer .second-footer {
-    margin-top: 2rem;
     display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;  
+    flex-wrap: wrap;
+    justify-content: around;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+
+.second-footer .brand-name, .second-footer .help, .second-footer .shop {
+    flex: 1 1 calc(33.33% - 1rem);
+
 }
 
 .second-footer ul li a {
@@ -525,6 +577,14 @@ footer .second-footer {
     .first-footer .exchange span img, .handpicked span img, .assurance span img{
         height: 70px;
         width: 80px;
+    }
+
+    .first-footer {
+        text-align: center;
+    }
+
+    .second-footer .brand-name, .second-footer .help, .second-footer .shop {
+        flex: 1 1 100%;
     }
 
 }
